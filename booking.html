@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Adventure — JOE Tour Guide & Travel</title>
+<meta name="description" content="Book your Kenyan safari, beach escape or bush fitness camp online and download your payment receipt instantly.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%230d1b12%22/><text x=%2250%22 y=%2266%22 font-size=%2250%22 text-anchor=%22middle%22 fill=%22%23d9a552%22 font-family=%22Georgia%22>J</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="preloader"><div class="preloader-mark">J</div></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">J</span>
+      <span>
+        <span class="brand-name">JOE <em>Tour Guide</em></span>
+        <span class="brand-sub">&amp; TRAVEL</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#safaris">Safari Tours</a>
+      <a href="index.html#coast">Beach Holidays</a>
+      <a href="index.html#destinations">Destinations</a>
+      <a href="gym.html">Gym &amp; Fitness</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="booking.html" class="nav-book active">Book Your Adventure</a>
+      <button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="index.html#about">About Us</a>
+  <a href="index.html#safaris">Safari Tours</a>
+  <a href="index.html#coast">Beach Holidays</a>
+  <a href="index.html#destinations">Destinations</a>
+  <a href="gym.html">Gym &amp; Fitness</a>
+  <a href="booking.html">Book Your Adventure</a>
+</div>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero" style="min-height:42vh;">
+  <div class="page-hero-media">
+    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1800&q=80" alt="Safari jeep at sunset">
+  </div>
+  <div class="container page-hero-content">
+    <div class="crumb"><a href="index.html" style="color:var(--cream-dim);">Home</a><span>/</span><span>Book Your Adventure</span></div>
+    <h1>Book your adventure</h1>
+    <p>Choose a package, tell us about your trip and pay securely online — your receipt is ready to download the moment you're confirmed.</p>
+  </div>
+</section>
+
+<!-- ============ BOOKING FLOW ============ -->
+<section class="section section-tight">
+  <div class="container">
+
+    <div class="booking-progress">
+      <div class="bp-step active" data-step="1"><div class="bp-circle">1</div><div class="bp-label">Package</div></div>
+      <div class="bp-line"></div>
+      <div class="bp-step" data-step="2"><div class="bp-circle">2</div><div class="bp-label">Trip Details</div></div>
+      <div class="bp-line"></div>
+      <div class="bp-step" data-step="3"><div class="bp-circle">3</div><div class="bp-label">Payment</div></div>
+      <div class="bp-line"></div>
+      <div class="bp-step" data-step="4"><div class="bp-circle">4</div><div class="bp-label">Confirmation</div></div>
+    </div>
+
+    <form id="booking-form" onsubmit="return false;">
+      <div class="booking-shell">
+
+        <!-- LEFT: form steps -->
+        <div class="booking-card">
+
+          <!-- STEP 1 — PACKAGE -->
+          <div class="form-step active" data-step="1">
+            <h2>Choose your package</h2>
+            <p class="step-desc">Pricing is per person. Change your guest count in the next step.</p>
+            <div class="pkg-grid">
+              <div class="pkg-option" data-pkg="explorer">
+                <div class="pkg-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <h4>Safari Explorer</h4>
+                <div class="pkg-price">$480 <small style="font-size:.7rem;color:#8a8368;">/ person</small></div>
+                <p>Maasai Mara game drives, sundowners &amp; a guided bush walk. 3 days.</p>
+              </div>
+              <div class="pkg-option" data-pkg="beach">
+                <div class="pkg-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <h4>Beach Escape</h4>
+                <div class="pkg-price">$320 <small style="font-size:.7rem;color:#8a8368;">/ person</small></div>
+                <p>Diani Beach stay with dhow sailing &amp; a snorkelling trip. 3 nights.</p>
+              </div>
+              <div class="pkg-option" data-pkg="combo">
+                <div class="pkg-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <h4>Kilimanjaro &amp; Coast</h4>
+                <div class="pkg-price">$890 <small style="font-size:.7rem;color:#8a8368;">/ person</small></div>
+                <p>Amboseli safari flowing into a Diani coastline finish. 7 days.</p>
+              </div>
+              <div class="pkg-option" data-pkg="custom">
+                <div class="pkg-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <h4>Custom Adventure</h4>
+                <div class="pkg-price">$650 <small style="font-size:.7rem;color:#8a8368;">/ person</small></div>
+                <p>Tell us your dates — JOE designs the itinerary around you.</p>
+              </div>
+              <div class="pkg-option" data-pkg="bushcamp" style="grid-column:1/-1;">
+                <div class="pkg-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <h4>Bush Fitness Camp</h4>
+                <div class="pkg-price">$210 <small style="font-size:.7rem;color:#8a8368;">/ person</small></div>
+                <p>Sunrise bootcamp, trail runs &amp; recovery yoga in the bush. Weekend.</p>
+              </div>
+            </div>
+            <div class="field" style="margin-top:26px;">
+              <label>Guests</label>
+              <div class="stepper">
+                <button type="button" id="guest-minus">−</button>
+                <span id="guest-count">2</span>
+                <button type="button" id="guest-plus">+</button>
+              </div>
+            </div>
+            <div class="form-nav">
+              <span></span>
+              <button type="button" class="btn btn-gold step-next">Continue</button>
+            </div>
+          </div>
+
+          <!-- STEP 2 — TRIP DETAILS -->
+          <div class="form-step" data-step="2">
+            <h2>Trip details</h2>
+            <p class="step-desc">We'll use this to confirm your booking and send your receipt.</p>
+            <div class="field-grid">
+              <div class="field"><label>Full name</label><input id="full-name" type="text" placeholder="Jane Traveller" required><span class="field-error">Please enter your name.</span></div>
+              <div class="field"><label>Email address</label><input id="email" type="email" placeholder="you@email.com" required><span class="field-error">Please enter a valid email.</span></div>
+            </div>
+            <div class="field-grid">
+              <div class="field"><label>Phone number</label><input id="phone" type="tel" placeholder="+254 7xx xxx xxx" required><span class="field-error">Please enter your phone number.</span></div>
+              <div class="field"><label>Preferred start date</label><input id="start-date" type="date" required><span class="field-error">Please choose a date.</span></div>
+            </div>
+            <div class="field">
+              <label>Notes for your guide (optional)</label>
+              <textarea placeholder="Dietary needs, celebration dates, accessibility requirements…"></textarea>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="btn btn-ghost-dark step-back">Back</button>
+              <button type="button" class="btn btn-gold step-next">Continue to Payment</button>
+            </div>
+          </div>
+
+          <!-- STEP 3 — PAYMENT -->
+          <div class="form-step" data-step="3">
+            <h2>Payment</h2>
+            <p class="step-desc">This is a front-end demo checkout — no real charge is made. Card details stay on this page only.</p>
+
+            <div class="pay-methods">
+              <div class="pay-method selected" data-method="card">💳 Card</div>
+              <div class="pay-method" data-method="mpesa">📱 M-Pesa</div>
+              <div class="pay-method" data-method="paypal">🅿️ PayPal</div>
+            </div>
+
+            <div id="card-fields">
+              <div class="card-visual">
+                <div class="cv-chip"></div>
+                <div class="cv-number" id="cv-number">•••• •••• •••• ••••</div>
+                <div class="cv-row">
+                  <div>Card holder<b id="cv-name">YOUR NAME</b></div>
+                  <div>Expires<b id="cv-expiry">MM/YY</b></div>
+                </div>
+              </div>
+              <div class="field"><label>Name on card</label><input id="card-name" type="text" placeholder="Jane Traveller" required><span class="field-error">Enter the cardholder name.</span></div>
+              <div class="field"><label>Card number</label><input id="card-number" type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" maxlength="19" required><span class="field-error">Enter a 16-digit card number.</span></div>
+              <div class="field-grid">
+                <div class="field"><label>Expiry (MM/YY)</label><input id="card-expiry" type="text" placeholder="08/29" maxlength="5" required><span class="field-error">Enter a valid expiry date.</span></div>
+                <div class="field"><label>CVV</label><input id="card-cvv" type="password" inputmode="numeric" placeholder="123" maxlength="3" required><span class="field-error">Enter a 3-digit CVV.</span></div>
+              </div>
+            </div>
+            <div id="alt-pay-note" style="display:none; background:rgba(217,165,82,.1); border:1px dashed var(--gold-deep); border-radius:12px; padding:18px 20px; font-size:.88rem; color:#6b6656;">
+              You'll receive a prompt on your phone / PayPal account to approve this payment once you confirm. (Simulated for this demo.)
+            </div>
+
+            <div class="pay-processing">
+              <div class="spinner-ring"></div>
+              <p>Processing your payment securely…</p>
+            </div>
+
+            <div class="form-nav" id="payment-nav">
+              <button type="button" class="btn btn-ghost-dark step-back">Back</button>
+              <button type="button" class="btn btn-gold step-next">Pay &amp; Confirm Booking</button>
+            </div>
+          </div>
+
+          <!-- STEP 4 — CONFIRMATION -->
+          <div class="form-step" data-step="4">
+            <div class="confirm-wrap">
+              <div class="check-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg></div>
+              <h2>Booking confirmed!</h2>
+              <p>A confirmation has been sent to your email. Save your booking ID below.</p>
+              <div class="booking-id-chip">🎫 <span id="booking-id-text">JOE-XXXXXXX</span></div>
+
+              <div class="receipt-preview">
+                <div class="rp-head"><strong>JOE Tour Guide &amp; Travel</strong><span class="paid-stamp">PAID</span></div>
+                <div class="receipt-row"><span>Guest</span><b id="rp-name">—</b></div>
+                <div class="receipt-row"><span>Package</span><b id="rp-package">—</b></div>
+                <div class="receipt-row"><span>Guests</span><b id="rp-guests">—</b></div>
+                <div class="receipt-row"><span>Start date</span><b id="rp-date">—</b></div>
+                <div class="receipt-row"><span>Receipt No.</span><b id="rp-id">—</b></div>
+                <div class="receipt-row"><span>Issued</span><b id="rp-issued">—</b></div>
+                <div class="receipt-row" style="border-top:1px dashed rgba(22,20,15,.2); margin-top:8px; padding-top:14px; font-size:1rem;"><span>Total Paid</span><b id="rp-total" style="color:var(--gold-deep); font-family:var(--font-display); font-size:1.2rem;">—</b></div>
+              </div>
+
+              <div class="confirm-actions" style="margin-top:30px;">
+                <button type="button" id="download-receipt" class="btn btn-gold">⬇ Download Receipt (PDF)</button>
+                <button type="button" id="email-receipt" class="btn btn-ghost-dark">Email Me a Copy</button>
+                <button type="button" id="new-booking" class="btn btn-ghost-dark">Make Another Booking</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: summary -->
+        <aside class="summary-card reveal-right">
+          <h3>Booking Summary</h3>
+          <div class="summary-row"><span>Package</span><b data-sum-package>—</b></div>
+          <div class="summary-row"><span>Guests</span><b data-sum-guests>—</b></div>
+          <div class="summary-row"><span>Rate</span><b data-sum-rate>—</b></div>
+          <div class="summary-row"><span>Subtotal</span><b data-sum-subtotal>—</b></div>
+          <div class="summary-row"><span>Service &amp; booking fee</span><b data-sum-fees>—</b></div>
+          <div class="summary-total"><span>Total</span><b data-sum-total>—</b></div>
+          <div class="summary-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            <span>This checkout is a front-end demo — no real payment is processed. Connect a gateway like Stripe, PayPal or M-Pesa Daraja on a backend to accept real payments.</span>
+          </div>
+        </aside>
+
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>JOE Tour Guide &amp; Travel</h3>
+        <div class="footer-tag">Explore Kenya. Experience More.</div>
+        <p class="footer-desc">Kenyan-owned, locally guided journeys across the savannah, highlands and Indian Ocean coast.</p>
+        <div class="social-row">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#safaris">Safari Tours</a></li>
+          <li><a href="index.html#coast">Beach Holidays</a></li>
+          <li><a href="index.html#destinations">Destinations</a></li>
+          <li><a href="gym.html">Gym &amp; Fitness</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .7 3a2 2 0 01-.4 2.1L8 10.3a16 16 0 006 6l1.5-1.5a2 2 0 012.1-.4c1 .4 2 .6 3 .7a2 2 0 011.4 2.1z"/></svg>+254 700 000 000</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 01-9.2 8.4 8.5 8.5 0 01-4-1.1L3 20l1.3-4.6a8.5 8.5 0 01-1.1-4.2A8.4 8.4 0 0112.5 3a8.4 8.4 0 018.5 8.5z"/></svg>WhatsApp</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6.5l9 6 9-6"/><rect x="3" y="4.5" width="18" height="15" rx="1.5"/></svg>hello@joetourguide.co.ke</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10.5c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10.5" r="3"/></svg>Nairobi, Kenya</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> JOE Tour Guide &amp; Travel. All rights reserved.</span>
+      <span>Built with 🧡 for the wild at heart.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
